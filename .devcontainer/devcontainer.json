@@ -1,6 +1,6 @@
 {
     "name": "eBUS App",
-    "image": "mcr.microsoft.com/devcontainers/javascript-node:18",
+    "image": "mcr.microsoft.com/devcontainers/javascript-node:26",
     "customizations": {
         "vscode": {
             "extensions": [
